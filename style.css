@@ -1,0 +1,46 @@
+*{
+    margin: 0px;
+    padding:0px;
+}
+html{
+    font-size: 10px;
+
+}
+/* Desktop First*/
+.container-one{
+    background-color: #d9d9d9;
+    width: 100%;
+    height: 30vh;
+    margin-bottom: 2rem;
+}
+
+.container-two{
+    background: #eeeeee;
+    width: 95%;
+    height: 40vh;
+    margin: 0 auto;
+    margin-bottom: 2rem;
+}
+
+
+.container-three{
+    width: 80%;
+    margin: 0 auto;
+}
+@media(max-width: 1007px){
+    .container-two{
+        width: 80%;
+    }
+
+}
+
+@media(max-width:640px){
+    .container-one{
+        margin-bottom: 0;
+    }
+    .container-two{
+        width: 100%;
+       
+    }
+
+}
